@@ -1,4 +1,7 @@
 # gateway-rs
+
+[简体中文](README.zh-CN.md)
+
 ##### OpenIoTHub gateway for ESP32
 ##### [golang version](https://github.com/OpenIoTHub/gateway-go) 
 #### TODO List: 
